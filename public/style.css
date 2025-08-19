@@ -1,0 +1,45 @@
+<link rel="stylesheet" href="style.css">
+/* style.css */
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0;
+}
+
+.chat-box {
+  width: 80%;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  max-height: 500px;
+}
+
+.message {
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  word-wrap: break-word; /* Mencegah teks keluar dari container */
+}
+
+.message p {
+  margin: 0; /* Menghapus margin default pada tag <p> */
+}
+
+.user {
+  background-color: #e2f0ff;
+  text-align: right;
+  margin-left: auto; /* Align to the right */
+  clear: both; /* Prevent floating issues */
+}
+
+.bot {
+  background-color: #f9f9f9;
+  text-align: left;
+  margin-right: auto; /* Align to the left */
+  clear: both; /* Prevent floating issues */
+}
